@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-units-converter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Units converter for physics: length, mass, time, area, volume, energy, pressure, force and speed, with prefixes and scientific notation, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
